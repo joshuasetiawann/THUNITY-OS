@@ -1,21 +1,24 @@
 <div align="center">
 
-# THUOS
+# 🖥️ THUOS
 
 **An experimental x86 operating system written in C and assembly.**
-Explore kernel development, a graphical desktop, device input, and small built-in applications in QEMU.
 
-[![version](https://img.shields.io/badge/version-0.20.0%20%22AI--Native%22-6aa9ff?style=flat-square)](CHANGELOG.md)
-[![arch](https://img.shields.io/badge/arch-x86%20·%20i386%2032--bit-3d8bdc?style=flat-square)](#)
-[![boot](https://img.shields.io/badge/boot-QEMU%20%2B%20GRUB%20ISO%20✓-2bb5a0?style=flat-square)](docs/THUOS_REALITY_CHECK.md)
-[![input](https://img.shields.io/badge/input-PS%2F2%20%2B%20USB--HID%20(xHCI)-ff9f1c?style=flat-square)](#)
-[![tests](https://img.shields.io/badge/tests-host%20units%20%2B%20boot%20smoke-7c8aa0?style=flat-square)](#quick-start)
-[![made with](https://img.shields.io/badge/made%20with-C%20%2B%20x86%20asm-555?style=flat-square)](#)
+[![version](https://img.shields.io/badge/version-0.20.0%20%22AI--Native%22-6aa9ff?style=flat)](CHANGELOG.md)
+[![arch](https://img.shields.io/badge/arch-x86%20·%20i386%2032--bit-3d8bdc?style=flat)](#)
+[![boot](https://img.shields.io/badge/boot-QEMU%20%2B%20GRUB%20ISO%20✓-2bb5a0?style=flat)](docs/THUOS_REALITY_CHECK.md)
+[![input](https://img.shields.io/badge/input-PS%2F2%20%2B%20USB--HID%20(xHCI)-ff9f1c?style=flat)](#)
+[![tests](https://img.shields.io/badge/tests-host%20units%20%2B%20boot%20smoke-7c8aa0?style=flat)](#quick-start)
+[![made with](https://img.shields.io/badge/made%20with-C%20%2B%20x86%20asm-555?style=flat)](#)
+
+</div>
+
+---
+
+Explore kernel development, a graphical desktop, device input, and small built-in applications in QEMU.
 
 <img src="preview/screenshots/desktop.png" width="780" alt="The THU Desktop running in QEMU"><br>
 <sub><b>Real screenshot</b> — THUOS 0.19.0 booted in QEMU (not a mockup). Top bar + clock, a rounded terminal window, and a dock of apps.</sub>
-
-</div>
 
 > **THUOS** is a freestanding operating-system kernel written in C and x86 assembly.
 > It boots via Multiboot, brings up paging, cooperative multitasking, a RAM
