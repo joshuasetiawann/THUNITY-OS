@@ -2,10 +2,10 @@
 
 # THUOS
 
-**A from-scratch personal operating system** — a real, bootable x86 kernel with a
-modern desktop, built incrementally toward a calm, local-first OS.
+**An experimental x86 operating system written in C and assembly.**
+Explore kernel development, a graphical desktop, device input, and small built-in applications in QEMU.
 
-[![version](https://img.shields.io/badge/version-0.19.0%20%22USB%22-6aa9ff?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.20.0%20%22AI--Native%22-6aa9ff?style=flat-square)](CHANGELOG.md)
 [![arch](https://img.shields.io/badge/arch-x86%20·%20i386%2032--bit-3d8bdc?style=flat-square)](#)
 [![boot](https://img.shields.io/badge/boot-QEMU%20%2B%20GRUB%20ISO%20✓-2bb5a0?style=flat-square)](docs/THUOS_REALITY_CHECK.md)
 [![input](https://img.shields.io/badge/input-PS%2F2%20%2B%20USB--HID%20(xHCI)-ff9f1c?style=flat-square)](#)
@@ -29,6 +29,15 @@ modern desktop, built incrementally toward a calm, local-first OS.
 - **AI-native foundation (host-tested):** in-kernel AI service/model/task/permission/audit core + `ai` shell namespace — **design-only bridge**, *no* inference/networking/Docker/Python yet ([doc](docs/39_AI_NATIVE_GENERAL_OS_FOUNDATION.md) · [bridge strategy](docs/40_THUNITY_AI_BRIDGE_STRATEGY.md))
 
 ---
+
+## Start here
+
+- [Quick start](#quick-start): build and boot the kernel.
+- [Reality check](docs/THUOS_REALITY_CHECK.md): implemented behavior and limitations.
+- [Changelog](CHANGELOG.md): development history.
+- [AI foundation](docs/39_AI_NATIVE_GENERAL_OS_FOUNDATION.md): the in-kernel design; it does not provide model inference yet.
+
+This is a development OS for experimentation. The screenshots below are existing QEMU captures from version 0.19.0; the source documentation identifies version 0.20.0. HTML files in `preview/` include separate interface concepts and should not be confused with kernel functionality.
 
 ## Screenshots
 
